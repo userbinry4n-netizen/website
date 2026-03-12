@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculus 2 Midterm Review</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: #f5f4f0;
+      color: #1a1a1a;
+      line-height: 1.75;
+      padding: 2rem 1rem;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .doc-header {
+      background: #1a3a5c;
+      color: #fff;
+      border-radius: 10px;
+      padding: 2.5rem 2.5rem 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .doc-header h1 {
+      font-size: 2rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.3rem;
+    }
+    .doc-header .subtitle {
+      font-size: 0.95rem;
+      opacity: 0.75;
+      font-style: italic;
+    }
+
+    .section {
+      background: #fff;
+      border-radius: 10px;
+      padding: 2rem 2.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      color: #1a3a5c;
+      border-bottom: 2px solid #d0dce8;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      color: #2a5080;
+      margin: 1.4rem 0 0.5rem;
+    }
+
+    p { margin-bottom: 0.9rem; }
+
+    ul {
+      padding-left: 1.5rem;
+      margin-bottom: 0.9rem;
+    }
+    ul li { margin-bottom: 0.4rem; }
+
+    .problem {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1.8rem 2.5rem;
+      margin-bottom: 1.8rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      border-left: 4px solid #1a3a5c;
+    }
+
+    .problem-label {
+      font-size: 0.8rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #1a3a5c;
+      margin-bottom: 0.4rem;
+    }
+
+    .problem h2 {
+      font-size: 1.1rem;
+      border-bottom: 1px solid #d0dce8;
+      margin-bottom: 1rem;
+      color: #111;
+    }
+
+    .proof {
+      background: #f7f9fc;
+      border-radius: 7px;
+      padding: 1.2rem 1.5rem;
+      margin-top: 1rem;
+      font-size: 0.97rem;
+    }
+
+    .proof-title {
+      font-size: 0.75rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #888;
+      margin-bottom: 0.8rem;
+    }
+
+    .proof-step {
+      margin-bottom: 0.7rem;
+    }
+
+    .answer-box {
+      background: #e8f0e8;
+      border: 1px solid #b0c8b0;
+      border-radius: 6px;
+      padding: 0.6rem 1rem;
+      margin-top: 1rem;
+      font-weight: bold;
+      color: #1a4a1a;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1rem 0;
+      font-size: 0.95rem;
+    }
+    th {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 0.55rem 1rem;
+      text-align: left;
+    }
+    td {
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #f5f8fb; }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.7rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      margin-left: 0.5rem;
+      vertical-align: middle;
+    }
+    .badge-convergent { background: #d4edda; color: #155724; }
+    .badge-divergent  { background: #f8d7da; color: #721c24; }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #aaa;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header class="doc-header">
+    <h1>Calculus 2 Midterm Review</h1>
+    <p class="subtitle">Stewart Textbook — Chapter 7 &nbsp;|&nbsp; Integration Techniques</p>
+  </header>
+
+  <section class="section">
+    <h2>Overview</h2>
+    <p>
+      The proctored portion of the exam comprises <strong>twenty questions</strong> with a time limit of
+      <strong>120 minutes</strong>. Access is restricted to SmarterProctor or a designated testing center.
+      A basic scientific calculator is provided virtually, though the exam does not require substantial calculations.
+    </p>
+    <p>The examination primarily focuses on integrals encountered in <strong>Chapter 7</strong> of the Stewart textbook and typically involves only elementary fraction addition or multiplication.</p>
+
+    <h3>Topics Covered</h3>
+    <ul>
+      <li>Integration by Parts</li>
+      <li>Trigonometric Substitution</li>
+      <li>Partial Fraction Decomposition <em>(matrices not required)</em></li>
+      <li>Improper Integrals — Type 1 &amp; Type 2</li>
+    </ul>
+
+    <h3>Study Suggestions</h3>
+    <ul>
+      <li>Review past quizzes and homework</li>
+      <li>Re-read the textbook</li>
+      <li>Review past lectures posted in Ivy Learn</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Methods of Integration</h2>
+
+    <h3>U-Substitution</h3>
+    <p>
+      Introduce a new variable to simplify the integrand. Always substitute the final expression back into the original variable.
+      \[ \int f(x)\,dx \;\longrightarrow\; \int f(u)\,du \]
+    </p>
+
+    <h3>Integration by Parts</h3>
+    <p>
+      When the integrand is a product of two functions, choose \(u\) and \(dv\) strategically:
+      \[ \int u\,dv = uv - \int v\,du \]
+    </p>
+
+    <h3>Trigonometric Substitution</h3>
+    <p>Use the following substitutions to eliminate square roots:</p>
+    <table>
+      <thead><tr><th>Form in Integrand</th><th>Substitution</th></tr></thead>
+      <tbody>
+        <tr><td>\(x^2 + a^2\)</td><td>\(x = a\tan\theta\)</td></tr>
+        <tr><td>\(x^2 - a^2\)</td><td>\(x = a\sec\theta\)</td></tr>
+        <tr><td>\(a^2 - x^2\)</td><td>\(x = a\sin\theta\)</td></tr>
+      </tbody>
+    </table>
+    <p>Always substitute the final answer back into the original variable using a reference triangle.</p>
+
+    <h3>Partial Fraction Decomposition</h3>
+    <p>
+      Decompose a rational integrand into simpler fractions. For example:
+      \[ \int \frac{f(x)}{(x+1)(x-1)}\,dx = \int\!\left[\frac{A}{x+1} + \frac{B}{x-1}\right]dx \]
+    </p>
+
+    <h3>Note on Definite Integrals</h3>
+    <p>
+      When substituting variables in a definite integral, either change the bounds to match the new variable,
+      or convert back to the original variable before evaluating.
+      Many problems require multiple integration methods — be prepared to restart if a chosen path becomes unworkable.
+    </p>
+  </section>
+
+  <!-- 7.1.9 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.1 — Integration by Parts</div>
+    <h2>Problem 7.1.9 &nbsp; Evaluate \(\displaystyle\int x\ln x\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Let \(u = \ln x\), \(\;dv = x\,dx\). Then \(\;du = \dfrac{dx}{x}\), \(\;v = \dfrac{1}{2}x^2\).</div>
+      <div class="proof-step">
+        \[
+          \int x\ln x\,dx
+          = \frac{1}{2}x^2\ln x - \int \frac{1}{2}x^2 \cdot \frac{1}{x}\,dx
+          = \frac{1}{2}x^2\ln x - \frac{1}{2}\int x\,dx
+        \]
+      </div>
+      <div class="answer-box">
+        \(\displaystyle\int x\ln x\,dx = \dfrac{1}{2}x^2\ln x - \dfrac{1}{4}x^2 + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.1.21 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.1 — Integration by Parts</div>
+    <h2>Problem 7.1.21 &nbsp; Evaluate \(\displaystyle\int e^{3x}\cos x\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Let \(I = \int e^{3x}\cos x\,dx\). Set \(u = e^{3x}\), \(\;dv = \cos x\,dx\), so \(du = 3e^{3x}dx\), \(v = \sin x\):</div>
+      <div class="proof-step">\[ I = e^{3x}\sin x - 3\int e^{3x}\sin x\,dx \]</div>
+      <div class="proof-step">Apply by parts again with \(u = e^{3x}\), \(dv = \sin x\,dx\):</div>
+      <div class="proof-step">\[ \int e^{3x}\sin x\,dx = -e^{3x}\cos x + 3\int e^{3x}\cos x\,dx \]</div>
+      <div class="proof-step">Substituting back:
+        \[ I = e^{3x}\sin x - 3\!\left(-e^{3x}\cos x + 3I\right) = e^{3x}\sin x + 3e^{3x}\cos x - 9I \]
+        \[ 10I = e^{3x}\sin x + 3e^{3x}\cos x + C \]
+      </div>
+      <div class="answer-box">
+        \(\displaystyle\int e^{3x}\cos x\,dx = \frac{1}{10}e^{3x}\sin x + \frac{3}{10}e^{3x}\cos x + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.1.35 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.1 — Integration by Parts</div>
+    <h2>Problem 7.1.35 &nbsp; Evaluate \(\displaystyle\int_0^{\pi} x\sin x\cos x\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Use the identity \(\sin 2x = 2\sin x\cos x\):</div>
+      <div class="proof-step">\[ \int_0^{\pi} x\sin x\cos x\,dx = \frac{1}{2}\int_0^{\pi} x\sin 2x\,dx \]</div>
+      <div class="proof-step">Let \(u = x\), \(\;dv = \sin 2x\,dx\), so \(du = dx\), \(\;v = -\tfrac{1}{2}\cos 2x\):</div>
+      <div class="proof-step">
+        \[
+          \frac{1}{2}\int_0^{\pi} x\sin 2x\,dx
+          = \frac{1}{2}\!\left[-\frac{1}{2}x\cos 2x\right]_0^{\pi} + \frac{1}{4}\!\left[\frac{1}{2}\sin 2x\right]_0^{\pi}
+          = -\frac{\pi}{4}
+        \]
+      </div>
+      <div class="answer-box">
+        \(\displaystyle\int_0^{\pi} x\sin x\cos x\,dx = -\dfrac{\pi}{4}\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.2.1 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.2 — Trigonometric Integrals</div>
+    <h2>Problem 7.2.1 &nbsp; Evaluate \(\displaystyle\int \sin^3 x\cos^2 x\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Split off one \(\sin x\) factor and apply \(\sin^2 x = 1 - \cos^2 x\):</div>
+      <div class="proof-step">
+        \[ \int (1-\cos^2 x)\cos^2 x\sin x\,dx \]
+      </div>
+      <div class="proof-step">Let \(u = \cos x\), \(\;du = -\sin x\,dx\):</div>
+      <div class="proof-step">
+        \[ \int (u^4 - u^2)\,du = \frac{1}{5}u^5 - \frac{1}{3}u^3 + C \]
+      </div>
+      <div class="answer-box">
+        \(\displaystyle\int \sin^3 x\cos^2 x\,dx = \dfrac{1}{5}\cos^5 x - \dfrac{1}{3}\cos^3 x + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.2.23 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.2 — Trigonometric Integrals</div>
+    <h2>Problem 7.2.23 &nbsp; Evaluate \(\displaystyle\int \tan^2 x\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Use the identity \(\tan^2 x = \sec^2 x - 1\):</div>
+      <div class="proof-step">\[ \int(\sec^2 x - 1)\,dx \]</div>
+      <div class="answer-box">
+        \(\displaystyle\int \tan^2 x\,dx = \tan x - x + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.2.25 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.2 — Trigonometric Integrals</div>
+    <h2>Problem 7.2.25 &nbsp; Evaluate \(\displaystyle\int \tan^4 x\sec^6 x\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Let \(u = \tan x\), \(\;du = \sec^2 x\,dx\). Factor out \(\sec^2 x\) and write \(\sec^4 x = (1+\tan^2 x)^2\):</div>
+      <div class="proof-step">
+        \[ \int u^4(1+u^2)^2\,du = \int(u^8 + 2u^6 + u^4)\,du \]
+      </div>
+      <div class="answer-box">
+        \(\displaystyle\int \tan^4 x\sec^6 x\,dx = \dfrac{1}{9}\tan^9 x + \dfrac{2}{7}\tan^7 x + \dfrac{1}{5}\tan^5 x + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.3.1 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.3 — Trigonometric Substitution</div>
+    <h2>Problem 7.3.1 &nbsp; Evaluate \(\displaystyle\int \dfrac{x^3}{\sqrt{1+x^2}}\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Let \(x = \tan\theta\), \(\;dx = \sec^2\theta\,d\theta\), \(\;\sqrt{1+x^2} = \sec\theta\):</div>
+      <div class="proof-step">
+        \[ \int \frac{\tan^3\theta\sec^2\theta}{\sec\theta}\,d\theta = \int(\sec^2\theta - 1)\sec\theta\tan\theta\,d\theta \]
+      </div>
+      <div class="proof-step">Let \(u = \sec\theta\), \(\;du = \sec\theta\tan\theta\,d\theta\):</div>
+      <div class="proof-step">\[ \int(u^2-1)\,du = \tfrac{1}{3}u^3 - u + C = \tfrac{1}{3}\sec^3\theta - \sec\theta + C \]</div>
+      <div class="answer-box">
+        \(\displaystyle\int \frac{x^3}{\sqrt{1+x^2}}\,dx = \tfrac{1}{3}(1+x^2)^{3/2} - \sqrt{1+x^2} + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.3.2 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.3 — Trigonometric Substitution</div>
+    <h2>Problem 7.3.2 &nbsp; Evaluate \(\displaystyle\int \dfrac{x^3}{\sqrt{9-x^2}}\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Let \(x = 3\sin\theta\), \(\;dx = 3\cos\theta\,d\theta\), \(\;\sqrt{9-x^2} = 3\cos\theta\):</div>
+      <div class="proof-step">
+        \[ 27\int \sin^3\theta\,d\theta = 27\int(1-\cos^2\theta)\sin\theta\,d\theta \]
+      </div>
+      <div class="proof-step">Let \(u = \cos\theta\):</div>
+      <div class="proof-step">\[ -27\int(1-u^2)\,du = -27u + 9u^3 + C \]</div>
+      <div class="proof-step">Back-substitute using \(\cos\theta = \dfrac{\sqrt{9-x^2}}{3}\):</div>
+      <div class="answer-box">
+        \(\displaystyle\int \frac{x^3}{\sqrt{9-x^2}}\,dx = \left(-6 - \tfrac{1}{3}x^2\right)\sqrt{9-x^2} + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.3.3 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.3 — Trigonometric Substitution</div>
+    <h2>Problem 7.3.3 &nbsp; Evaluate \(\displaystyle\int \dfrac{x^2}{\sqrt{x^2-2}}\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Let \(x = \sqrt{2}\sec\theta\), so \(\sqrt{x^2-2} = \sqrt{2}\tan\theta\):</div>
+      <div class="proof-step">\[ 2\int\sec^3\theta\,d\theta \]</div>
+      <div class="proof-step">Apply by parts on \(\int\sec^3\theta\,d\theta\) with \(u = \sec\theta\), \(dv = \sec^2\theta\,d\theta\), then solve:</div>
+      <div class="proof-step">
+        \[ \int\sec^3\theta\,d\theta = \sec\theta\tan\theta + \ln|\sec\theta+\tan\theta| + C \]
+      </div>
+      <div class="proof-step">Convert back using \(\sec\theta = x/\sqrt{2}\), \(\tan\theta = \sqrt{x^2-2}/\sqrt{2}\) and absorb \(-\ln 2\) into \(C\):</div>
+      <div class="answer-box">
+        \(\displaystyle\int \frac{x^2}{\sqrt{x^2-2}}\,dx = \dfrac{x\sqrt{x^2-2}}{2} + \ln\!\left|x + \sqrt{x^2-2}\right| + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.4.EP.1 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.4 — Partial Fractions</div>
+    <h2>Problem 7.4.EP.1 &nbsp; Find \(\displaystyle\int \dfrac{x^3+x}{x-1}\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Perform polynomial long division first:</div>
+      <div class="proof-step">\[ \frac{x^3+x}{x-1} = x^2 + x + 2 + \frac{2}{x-1} \]</div>
+      <div class="proof-step">\[ \int\!\left(x^2 + x + 2 + \frac{2}{x-1}\right)dx \]</div>
+      <div class="answer-box">
+        \(\displaystyle\int \frac{x^3+x}{x-1}\,dx = \dfrac{1}{3}x^3 + \dfrac{1}{2}x^2 + 2\ln|x-1| + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.4.7 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.4 — Partial Fractions</div>
+    <h2>Problem 7.4.7 &nbsp; Find \(\displaystyle\int \dfrac{5}{(x-1)(x+4)}\,dx\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution</div>
+      <div class="proof-step">Decompose: \(\dfrac{5}{(x-1)(x+4)} = \dfrac{A}{x-1} + \dfrac{B}{x+4}\)</div>
+      <div class="proof-step">Solving \(A + B = 0\), \(4A - B = 1\) gives \(A = \tfrac{1}{5}\), \(B = -\tfrac{1}{5}\):</div>
+      <div class="proof-step">\[ \int\!\left[\frac{1}{x-1} - \frac{1}{x+4}\right]dx \]</div>
+      <div class="answer-box">
+        \(\displaystyle\int \frac{5}{(x-1)(x+4)}\,dx = \ln|x-1| - \ln|x+4| + C\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.8.5 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.8 — Improper Integrals</div>
+    <h2>Problem 7.8.5 &nbsp; \(\displaystyle\int_1^{\infty} 2x^{-3}\,dx\) <span class="badge badge-convergent">Convergent</span></h2>
+    <div class="proof">
+      <div class="proof-title">Solution (Type 1 Improper Integral)</div>
+      <div class="proof-step">
+        \[
+          \lim_{t\to\infty}\int_1^t 2x^{-3}\,dx
+          = \lim_{t\to\infty}\!\left[-x^{-2}\right]_1^t
+          = \lim_{t\to\infty}(-t^{-2}+1) = 1
+        \]
+      </div>
+      <div class="answer-box">\(\displaystyle\int_1^{\infty} 2x^{-3}\,dx = 1\)</div>
+    </div>
+  </div>
+
+  <!-- 7.8.7 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.8 — Improper Integrals</div>
+    <h2>Problem 7.8.7 &nbsp; \(\displaystyle\int_0^{\infty} e^{-2x}\,dx\) <span class="badge badge-convergent">Convergent</span></h2>
+    <div class="proof">
+      <div class="proof-title">Solution (Type 1 Improper Integral)</div>
+      <div class="proof-step">
+        \[
+          \lim_{t\to\infty}\!\left[-\tfrac{1}{2}e^{-2x}\right]_0^t
+          = 0 + \tfrac{1}{2} = \tfrac{1}{2}
+        \]
+      </div>
+      <div class="answer-box">\(\displaystyle\int_0^{\infty} e^{-2x}\,dx = \dfrac{1}{2}\)</div>
+    </div>
+  </div>
+
+  <!-- 7.8.37 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.8 — Improper Integrals</div>
+    <h2>Problem 7.8.37 &nbsp; Evaluate \(\displaystyle\int_{-2}^{14} \dfrac{dx}{\sqrt[4]{x+2}}\)</h2>
+    <div class="proof">
+      <div class="proof-title">Solution (Type 2 — discontinuity at lower bound)</div>
+      <div class="proof-step">Let \(u = x+2\), \(\;du = dx\). Change limits: \(u(-2)=0\), \(u(14)=16\):</div>
+      <div class="proof-step">
+        \[
+          \int_0^{16} u^{-1/4}\,du
+          = \left[\tfrac{4}{3}u^{3/4}\right]_0^{16}
+          = \tfrac{4}{3}(16)^{3/4} = \tfrac{32}{3}
+        \]
+      </div>
+      <div class="answer-box">
+        \(\displaystyle\int_{-2}^{14} \frac{dx}{\sqrt[4]{x+2}} = \dfrac{32}{3}\)
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.8.39 -->
+  <div class="problem">
+    <div class="problem-label">Section 7.8 — Improper Integrals</div>
+    <h2>Problem 7.8.39 &nbsp; \(\displaystyle\int_{-2}^{3} \dfrac{1}{x^4}\,dx\) <span class="badge badge-divergent">Divergent</span></h2>
+    <div class="proof">
+      <div class="proof-title">Solution (Type 2 — vertical asymptote at \(x=0\))</div>
+      <div class="proof-step">There is a discontinuity at \(x = 0\) on \([-2, 3]\). Split the integral:</div>
+      <div class="proof-step">
+        \[
+          \lim_{t\to 0^-}\int_{-2}^{t}\frac{1}{x^4}\,dx + \lim_{t\to 0^+}\int_{t}^{3}\frac{1}{x^4}\,dx
+        \]
+      </div>
+      <div class="proof-step">Evaluating the first piece: \(\displaystyle\lim_{t\to 0^-}\!\left[-\frac{1}{3x^3}\right]_{-2}^{t} \to +\infty\). Since at least one piece diverges, the integral is <strong>divergent</strong>.</div>
+      <div class="answer-box" style="background:#fdecea; border-color:#e4a0a0; color:#7a1c1c;">
+        \(\displaystyle\int_{-2}^{3}\frac{1}{x^4}\,dx\) is <strong>Divergent</strong>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>Calculus 2 Midterm Review &mdash; converted to HTML with MathJax rendering</footer>
+</body>
+</html>
